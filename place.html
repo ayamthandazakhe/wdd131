@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover South Africa, its geography, capitals, languages, currency and weather.">
+
+    <meta name="author" content="Your Name">
+    <meta name="theme-color" content="#006341">
+
+    <title>South Africa | Country Information</title>
+
+    <!-- Google Fonts API -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/place.css">
+
+    <!-- JavaScript -->
+    <script src="scripts/place.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <header class="site-header">
+
+        <div class="flag-stripe" aria-hidden="true"></div>
+
+        <h1>South Africa</h1>
+
+        <p class="tagline">A world in one country</p>
+
+    </header>
+
+    <main id="main-content">
+
+        <!-- Hero Image -->
+        <section class="hero" aria-label="South African landscape">
+
+            <picture>
+
+                <!-- Large desktop image -->
+                <source media="(min-width: 900px)" srcset="images/south-africa-large.webp" type="image/webp">
+
+                <!-- Medium tablet image -->
+                <source media="(min-width: 500px)" srcset="images/south-africa-medium.webp" type="image/webp">
+
+                <!-- Small mobile image -->
+                <img src="images/south-africa-small.webp" srcset="
+                    images/south-africa-small.webp 480w,
+                    images/south-africa-medium.webp 800w" sizes="100vw"
+                    alt="An African elephant in a South African savannah at sunset" width="1600" height="900"
+                    fetchpriority="high">
+
+            </picture>
+
+        </section>
+
+        <!-- Country Information and Weather -->
+        <div class="content-grid">
+
+            <!-- Data Section -->
+            <section class="card data-card" aria-labelledby="data-heading">
+
+                <h2 id="data-heading">Data</h2>
+
+                <dl class="data-list">
+
+                    <div>
+                        <dt>Area:</dt>
+                        <dd>1,221,037 km²</dd>
+                    </div>
+
+                    <div>
+                        <dt>Population:</dt>
+                        <dd>About 63 million</dd>
+                    </div>
+
+                    <div>
+                        <dt>Capitals:</dt>
+                        <dd>Pretoria, Cape Town and Bloemfontein</dd>
+                    </div>
+
+                    <div>
+                        <dt>Official languages:</dt>
+                        <dd>12</dd>
+                    </div>
+
+                    <div>
+                        <dt>Currency:</dt>
+                        <dd>South African Rand (ZAR)</dd>
+                    </div>
+
+                    <div>
+                        <dt>Time Zone:</dt>
+                        <dd>South Africa Standard Time (UTC +2)</dd>
+                    </div>
+
+                    <div>
+                        <dt>Calling Code:</dt>
+                        <dd>+27</dd>
+                    </div>
+
+                    <div>
+                        <dt>Internet Domain:</dt>
+                        <dd>.za</dd>
+                    </div>
+
+                </dl>
+
+            </section>
+
+            <!-- Weather Section -->
+            <section class="card weather-card" aria-labelledby="weather-heading">
+
+                <h2 id="weather-heading">Weather</h2>
+
+                <!-- Mobile SVG weather icon -->
+                <img class="weather-icon" src="images/weather-partly-cloudy.svg" alt="" width="64" height="64">
+
+                <dl class="weather-list">
+
+                    <div>
+                        <dt>Temperature:</dt>
+                        <dd>
+                            <span id="temperature">10</span> °C
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt>Conditions:</dt>
+                        <dd>Partly Cloudy</dd>
+                    </div>
+
+                    <div>
+                        <dt>Wind Speed:</dt>
+                        <dd>
+                            <span id="wind-speed">5</span> km/h
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt>Wind Chill:</dt>
+                        <dd id="wind-chill">N/A</dd>
+                    </div>
+
+                </dl>
+
+                <p class="weather-note">
+                    Sample weather values for the assignment,
+                    not a live forecast.
+                </p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <p>
+            &copy;
+            <span id="current-year"></span>
+            | South Africa Country Page | 🌍Ayamthanda Zakhe🌍
+        </p>
+
+        <p>
+            Last Modified:
+            <span id="last-modified"></span>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

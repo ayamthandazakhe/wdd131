@@ -1,0 +1,262 @@
+/* CSS VARIABLES */
+:root {
+    --sa-green: #006341;
+    --sa-red: #b32025;
+    --sa-blue: #00205b;
+    --sa-gold: #f2b323;
+    --sa-black: #111111;
+    --sa-white: #ffffff;
+
+    --page-background: #f2f4f3;
+    --border: #c7cfca;
+}
+
+/* GENERAL SETTINGS */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--page-background);
+    color: var(--sa-black);
+    font-family: "Roboto", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* SKIP LINK */
+.skip-link {
+    position: absolute;
+    top: -4rem;
+    left: 1rem;
+    z-index: 10;
+    padding: 0.7rem 1rem;
+    background: var(--sa-white);
+    color: var(--sa-blue);
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+/* HEADER */
+.site-header {
+    padding: 1rem 1rem 1.2rem;
+    background: var(--sa-green);
+    color: var(--sa-white);
+    text-align: center;
+}
+
+/* FLAG COLOUR DECORATION */
+.flag-stripe {
+    width: min(15rem, 70%);
+    height: 0.45rem;
+    margin: 0 auto 0.75rem;
+
+    border-top: 0.12rem solid var(--sa-gold);
+    border-bottom: 0.12rem solid var(--sa-white);
+
+    background: var(--sa-red);
+}
+
+/* MAIN HEADING */
+h1 {
+    margin: 0;
+    font-size: clamp(2rem, 7vw, 3rem);
+    line-height: 1.15;
+}
+
+.tagline {
+    margin: 0.35rem 0 0;
+    color: var(--sa-white);
+    font-size: 1rem;
+}
+
+/* MAIN CONTENT */
+main {
+    width: min(100%, 1200px);
+    margin: 0 auto;
+    background: var(--sa-white);
+}
+
+/* HERO IMAGE */
+.hero img {
+    display: block;
+    width: 100%;
+    height: clamp(15rem, 58vw, 30rem);
+    object-fit: cover;
+    object-position: center 48%;
+}
+
+/* CONTENT GRID */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1.25rem;
+}
+
+/* CARDS */
+.card {
+    min-width: 0;
+    padding: 1.15rem;
+
+    border: 1px solid var(--border);
+    border-top: 0.4rem solid var(--sa-green);
+
+    border-radius: 0.35rem;
+
+    background: var(--sa-white);
+
+    box-shadow: 0 0.15rem 0.55rem rgb(0 0 0 / 9%);
+}
+
+/* SECTION HEADINGS */
+.card h2 {
+    margin: 0 0 1rem;
+    color: var(--sa-blue);
+    font-size: 1.55rem;
+    line-height: 1.25;
+    text-align: center;
+}
+
+/* DATA AND WEATHER */
+.data-list,
+.weather-list {
+    margin: 0;
+}
+
+.data-list div,
+.weather-list div {
+    display: grid;
+    grid-template-columns: minmax(7.5rem, 42%) minmax(0, 1fr);
+    gap: 0.65rem;
+
+    padding: 0.48rem 0;
+
+    border-bottom: 1px solid #d9dfdb;
+}
+
+.data-list div:last-child,
+.weather-list div:last-child {
+    border-bottom: 0;
+}
+
+/* DEFINITION LIST */
+dt {
+    font-weight: 700;
+    text-align: right;
+}
+
+dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* WEATHER ICON */
+.weather-icon {
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 15px;
+    object-fit: contain;
+}
+
+/* WEATHER NOTE */
+.weather-note {
+    margin: 1rem 0 0;
+    color: #404640;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+/* FOOTER */
+.site-footer {
+    padding: 1rem;
+
+    border-top: 0.45rem solid var(--sa-gold);
+
+    background: var(--sa-blue);
+    color: var(--sa-white);
+
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0.25rem 0;
+}
+
+/* TABLET AND DESKTOP VIEW */
+@media screen and (min-width: 700px) {
+
+    .site-header {
+        padding: 1.25rem;
+    }
+
+    .content-grid {
+        position: relative;
+
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: start;
+
+        gap: 1.5rem;
+
+        margin-top: -4rem;
+
+        padding: 0 2rem 2rem;
+    }
+
+    .card {
+        background: var(--sa-white);
+    }
+
+    /* DESKTOP-ONLY WEATHER EMOJI */
+    .weather-card h2::after {
+        content: "🌤️";
+        display: inline-block;
+        margin-left: 8px;
+    }
+
+    /* Hide mobile SVG on desktop */
+    .weather-icon {
+        display: none;
+    }
+}
+
+/* LARGE DESKTOP VIEW */
+@media screen and (min-width: 1000px) {
+
+    .hero img {
+        height: 34rem;
+    }
+
+    .content-grid {
+        grid-template-columns: 1.25fr 0.75fr;
+
+        gap: 2rem;
+
+        margin-top: -5rem;
+
+        padding-right: 2.5rem;
+        padding-left: 2.5rem;
+    }
+
+    .card {
+        padding: 1.5rem;
+    }
+}
+
+/* ACCESSIBILITY: REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+}
