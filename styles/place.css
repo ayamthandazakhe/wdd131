@@ -265,7 +265,7 @@ dd {
 /* MOBILE: SHOW SVG WEATHER ICON */
 @media screen and (max-width: 699px) {
     .weather-card .weather-icon {
-        display: block !important;
+        display: block;
         width: 64px;
         height: 64px;
         margin: 0 auto 15px;
@@ -280,7 +280,7 @@ dd {
 /* DESKTOP: HIDE SVG AND SHOW EMOJI */
 @media screen and (min-width: 700px) {
     .weather-card .weather-icon {
-        display: none !important;
+        display: none;
     }
 
     .weather-card h2::after {
