@@ -260,3 +260,32 @@ dd {
         scroll-behavior: auto;
     }
 }
+
+
+/* MOBILE: SHOW SVG WEATHER ICON */
+@media screen and (max-width: 699px) {
+    .weather-card .weather-icon {
+        display: block !important;
+        width: 64px;
+        height: 64px;
+        margin: 0 auto 15px;
+        object-fit: contain;
+    }
+
+    .weather-card h2::after {
+        content: none;
+    }
+}
+
+/* DESKTOP: HIDE SVG AND SHOW EMOJI */
+@media screen and (min-width: 700px) {
+    .weather-card .weather-icon {
+        display: none !important;
+    }
+
+    .weather-card h2::after {
+        content: " 🌤️";
+        display: inline-block;
+        margin-left: 8px;
+    }
+}
