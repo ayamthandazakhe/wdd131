@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Review a product and share your experience.">
+<meta name="author" content="WDD 131 Student">
+<title>Product Review Form | WDD 131</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/form.css">
+<script src="js/form.js" defer></script>
+</head>
+<body>
+<header class="site-header"><h1>Product Review</h1></header>
+<main>
+<form method="get" action="review.html" id="reviewForm">
+<fieldset class="form-card">
+<legend>Share Your Experience</legend>
+<div class="form-group">
+<label for="productName">Product Name <span class="required-indicator">* Required</span></label>
+<select id="productName" name="productName" required>
+<option value="" disabled selected>Select a Product ...</option>
+</select>
+</div>
+<fieldset class="rating-fieldset">
+<legend>Overall Rating <span class="required-indicator">* Required</span></legend>
+<div class="rating-options">
+<label for="rating1"><span aria-hidden="true">★</span><input type="radio" id="rating1" name="rating" value="1" required><span class="visually-hidden">1 star</span></label>
+<label for="rating2"><span aria-hidden="true">★★</span><input type="radio" id="rating2" name="rating" value="2" required><span class="visually-hidden">2 stars</span></label>
+<label for="rating3"><span aria-hidden="true">★★★</span><input type="radio" id="rating3" name="rating" value="3" required><span class="visually-hidden">3 stars</span></label>
+<label for="rating4"><span aria-hidden="true">★★★★</span><input type="radio" id="rating4" name="rating" value="4" required><span class="visually-hidden">4 stars</span></label>
+<label for="rating5"><span aria-hidden="true">★★★★★</span><input type="radio" id="rating5" name="rating" value="5" required><span class="visually-hidden">5 stars</span></label>
+</div>
+</fieldset>
+<div class="form-group">
+<label for="installationDate">Date of Installation <span class="required-indicator">* Required</span></label>
+<input type="date" id="installationDate" name="installationDate" required>
+</div>
+<fieldset class="features-fieldset">
+<legend>Which features did you find useful in the product?</legend>
+<p class="hint">Check all that apply.</p>
+<label class="checkbox-label" for="durability"><input type="checkbox" id="durability" name="features" value="Durability">Durability</label>
+<label class="checkbox-label" for="easeOfUse"><input type="checkbox" id="easeOfUse" name="features" value="Ease of Use">Ease of Use</label>
+<label class="checkbox-label" for="performance"><input type="checkbox" id="performance" name="features" value="Performance">Performance</label>
+<label class="checkbox-label" for="design"><input type="checkbox" id="design" name="features" value="Design">Design</label>
+</fieldset>
+<div class="form-group">
+<label for="writtenReview">Written Review <span class="optional">(Optional)</span></label>
+<textarea id="writtenReview" name="writtenReview" rows="5"></textarea>
+</div>
+<div class="form-group">
+<label for="userName">Your Name <span class="optional">(Optional)</span></label>
+<input type="text" id="userName" name="userName" autocomplete="name">
+</div>
+<input class="submit-button" type="submit" value="Post Review">
+</fieldset>
+</form>
+</main>
+<footer>
+<p>&copy; <span id="currentYear"></span> | Product Review Form | South Africa</p>
+<p>Last Modification: <span id="lastModified"></span></p>
+</footer>
+</body>
+</html>
