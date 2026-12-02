@@ -1,0 +1,418 @@
+/* WDD 131 - South Africa website planning document */
+:root {
+  --green: #007749;
+  --gold: #FFB81C;
+  --red: #DE3831;
+  --blue: #002395;
+  --charcoal: #222222;
+  --cream: #F7F7F2;
+  --white: #FFFFFF;
+  --muted: #5D665F;
+  --border: #D9DED9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--charcoal);
+  background: var(--cream);
+  font-family: "Roboto", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 2.5rem max(6vw, 1.25rem);
+  color: var(--white);
+  background: var(--green);
+  border-bottom: 8px solid var(--gold);
+}
+
+.flag-mark {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--white);
+}
+
+.flag-mark span {
+  display: block;
+  width: 34px;
+  height: 34px;
+  border-left: 10px solid var(--green);
+  border-bottom: 10px solid var(--gold);
+  transform: rotate(45deg);
+}
+
+.eyebrow {
+  margin: 0 0 .35rem;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Poppins", Arial, sans-serif;
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 4vw, 2.7rem);
+}
+
+.header-subtitle {
+  margin: .5rem 0 0;
+  color: #F1F5F2;
+}
+
+main {
+  width: min(100% - 2rem, 1000px);
+  margin: 2rem auto 3rem;
+}
+
+.intro {
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.25rem;
+  background: var(--white);
+  border-left: 6px solid var(--gold);
+  border-radius: 10px;
+  box-shadow: 0 3px 14px #17251b0d;
+}
+
+.intro h2 {
+  margin: .15rem 0 .5rem;
+  color: var(--green);
+}
+
+.intro p:last-child {
+  margin-bottom: 0;
+}
+
+.plan-section {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 1rem;
+  padding: 1.75rem;
+  margin: 1.25rem 0;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.section-number {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--white);
+  background: var(--green);
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.plan-section h2 {
+  margin: 0 0 .8rem;
+  color: var(--green);
+}
+
+.plan-section h3 {
+  margin: .4rem 0;
+  color: var(--charcoal);
+  font-size: 1.08rem;
+}
+
+.plan-section p:first-of-type {
+  margin-top: 0;
+}
+
+ul {
+  padding-left: 1.3rem;
+}
+
+li {
+  margin: .35rem 0;
+}
+
+code {
+  padding: .15rem .4rem;
+  background: #EEF2EE;
+  border-radius: 4px;
+}
+
+.small-note {
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.scenario {
+  margin: .85rem 0;
+  padding: .9rem 1rem;
+  background: #F1F5F2;
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+}
+
+.scenario span,
+.font-label {
+  color: var(--green);
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.scenario p {
+  margin: .25rem 0 0;
+}
+
+.palette {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .8rem;
+  margin: 1rem 0;
+}
+
+.swatch {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+}
+
+.swatch-color {
+  height: 62px;
+}
+
+.swatch strong,
+.swatch span {
+  display: block;
+  padding: 0 .7rem;
+}
+
+.swatch strong {
+  padding-top: .5rem;
+}
+
+.swatch span {
+  padding-bottom: .7rem;
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.4;
+}
+
+.green {
+  background: #007749;
+}
+
+.gold {
+  background: #FFB81C;
+}
+
+.red {
+  background: #DE3831;
+}
+
+.blue {
+  background: #002395;
+}
+
+.charcoal {
+  background: #222222;
+}
+
+.cream {
+  background: #F7F7F2;
+}
+
+.contrast-note {
+  padding: .8rem 1rem;
+  background: #F1F5F2;
+  border-radius: 6px;
+}
+
+.font-sample {
+  padding: 1rem;
+  margin: .8rem 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.font-sample p {
+  margin: .25rem 0;
+}
+
+.font-label {
+  margin-bottom: .5rem !important;
+}
+
+.poppins-sample {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.roboto-sample {
+  font-family: "Roboto", sans-serif;
+  font-size: 1.15rem;
+}
+
+.wireframe-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.phone-frame,
+.desktop-frame {
+  padding: .55rem;
+  border: 3px solid #555;
+  border-radius: 14px;
+  background: #E8EAE7;
+}
+
+.phone-frame {
+  max-width: 260px;
+  margin: 0 auto;
+}
+
+.desktop-frame {
+  border-radius: 8px;
+}
+
+.wf-top,
+.wf-hero,
+.wf-block,
+.wf-footer {
+  margin: .35rem 0;
+  padding: .75rem .5rem;
+  text-align: center;
+  font-size: .72rem;
+  font-weight: 700;
+  border: 1px dashed #7D8980;
+  background: var(--white);
+}
+
+.wf-top {
+  display: flex;
+  justify-content: space-between;
+  gap: .25rem;
+  background: #DCE9DF;
+}
+
+.wf-hero {
+  padding: 1.25rem .5rem;
+  background: #FCECC5;
+}
+
+.wf-hero small {
+  font-weight: 400;
+}
+
+.wf-block {
+  min-height: 58px;
+  display: grid;
+  place-items: center;
+}
+
+.wf-footer {
+  color: var(--white);
+  background: var(--green);
+}
+
+.wf-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .4rem;
+}
+
+.wire-caption {
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.closing {
+  padding: 1.5rem;
+  background: #EAF1EC;
+  border-radius: 10px;
+  border-top: 5px solid var(--green);
+}
+
+.closing h2 {
+  margin-top: 0;
+  color: var(--green);
+}
+
+footer {
+  padding: 1.5rem;
+  color: var(--white);
+  text-align: center;
+  background: #183D2D;
+}
+
+footer p {
+  margin: .2rem;
+}
+
+@media (max-width: 650px) {
+  .site-header {
+    align-items: flex-start;
+    padding: 1.5rem 1rem;
+    gap: .8rem;
+  }
+
+  .flag-mark {
+    flex-basis: 46px;
+    width: 46px;
+    height: 46px;
+  }
+
+  .flag-mark span {
+    width: 25px;
+    height: 25px;
+    border-left-width: 7px;
+    border-bottom-width: 7px;
+  }
+
+  main {
+    width: min(100% - 1rem, 1000px);
+    margin-top: 1rem;
+  }
+
+  .plan-section {
+    grid-template-columns: 1fr;
+    padding: 1.15rem;
+    gap: .5rem;
+  }
+
+  .section-number {
+    width: 36px;
+    height: 36px;
+    font-size: .9rem;
+  }
+
+  .palette {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wireframe-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .desktop-frame {
+    overflow: hidden;
+  }
+
+  .wf-top {
+    font-size: .6rem;
+  }
+}
