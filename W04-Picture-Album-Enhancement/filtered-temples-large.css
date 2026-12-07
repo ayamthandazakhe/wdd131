@@ -1,0 +1,56 @@
+/* Desktop layout */
+@media (min-width: 700px) {
+  header {
+    padding: 1.1rem 4%;
+    flex-wrap: nowrap;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  #menu-button {
+    display: none;
+  }
+
+  nav,
+  nav.open {
+    display: flex;
+    flex-basis: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0;
+  }
+
+  nav a {
+    padding: 0.65rem 0.9rem;
+  }
+
+  main {
+    padding: 1.5rem 2rem;
+  }
+
+  .temple-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .temple-card {
+    padding: 1.1rem;
+  }
+
+  .temple-card img {
+    height: 240px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .temple-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .temple-card img {
+    height: 230px;
+  }
+}
